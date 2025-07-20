@@ -12,10 +12,13 @@ export function HeroSection() {
 
       <div className=" mx-10">
         <div>  
-              <h1 className="font-bold">
-              We share <span className="text-[#e24943]">ideas</span> worth spreading
+              <h1 className="font-bold text-wrap md:w-[640px]">
+                      We share <span className="text-[#e24943]">ideas</span> worth
+                  
                   </h1>
-           
+                  <h1>
+                  spreading
+           </h1>
        
 
           {/* <motion.div
@@ -43,7 +46,7 @@ export function HeroSection() {
             </div>
           </motion.div> */}
               </div>
-              <Link href={"https://heyzine.com/flip-book/09a47836c4.html"} className="relative top-10 text-[#e24943] font-bold">Know more! <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="absolute left-22 w-14 h-14"><path fill-rule="evenodd" d="M3.75 12a.75.75 0 01.75-.75h13.19l-5.47-5.47a.75.75 0 011.06-1.06l6.75 6.75a.75.75 0 010 1.06l-6.75 6.75a.75.75 0 11-1.06-1.06l5.47-5.47H4.5a.75.75 0 01-.75-.75z" clip-rule="evenodd" ></path></svg></Link>
+              <Link href={"https://heyzine.com/flip-book/09a47836c4.html"} className="relative top-10 text-[#e24943] font-bold">Know more! </Link>
       </div>
 
       {/* <div className="absolute bottom-10 left-0 right-0 flex justify-center animate-bounce">
