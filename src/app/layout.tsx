@@ -26,7 +26,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="Tedx icon" href="images/tedxicon.png" type="image/x-icon" />
+        <link rel="Tedx icon" href="/images/tedxicon.png" type="image/x-icon" />
         <link href="https://fonts.cdnfonts.com/css/neue-haas-grotesk-display-pro" rel="stylesheet"/>
                 
       </head>
