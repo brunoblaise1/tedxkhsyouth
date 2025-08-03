@@ -13,10 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TEDx Kigali High School Youth - Dare to Dream",
+  title: "TEDxKHS Youtgs",
   description:
     "TEDx Kigali High School Youth is a local gathering where live TED-like talks and performances are shared with the community.",
-  generator: "v0.dev",
 };
 
 export default function RootLayout({
