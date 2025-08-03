@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TEDxKHS Youtgs",
+  title: "TEDxKHS Youth",
   description:
     "TEDx Kigali High School Youth is a local gathering where live TED-like talks and performances are shared with the community.",
 };
