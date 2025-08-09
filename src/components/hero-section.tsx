@@ -46,7 +46,7 @@ export function HeroSection() {
             </div>
           </motion.div> */}
               </div>
-              <Link href={"https://heyzine.com/flip-book/09a47836c4.html"} className="relative top-10 text-[#e24943] font-bold">Know more! </Link>
+              <Link href={"https://heyzine.com/flip-book/53e1993e81.html"} className="relative top-10 text-[#e24943] font-bold">Know more! </Link>
       </div>
 
       {/* <div className="absolute bottom-10 left-0 right-0 flex justify-center animate-bounce">

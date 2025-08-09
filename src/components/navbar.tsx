@@ -70,7 +70,7 @@ export function Navbar() {
 
           <div className="flex items-center gap-4">
             <button className="bg-[#e24943] hover:bg-[#e24943]/90 text-white  p-2 m-2">
-              Buy Ticket
+              Get Ticket
             </button>
           </div>
         </div>
