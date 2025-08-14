@@ -2,24 +2,21 @@
 
 import Link from "next/link"
 
-
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center overflow-hidden px-4 sm:px-6">
       {/* <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,43,30,0.1),transparent_70%)]" />
       </div> */}
 
-      <div className=" mx-10">
+      <div className="mx-auto w-full">
         <div>  
-              <h1 className="font-bold text-wrap md:w-[640px]">
-                      We share <span className="text-[#e24943]">ideas</span> worth
-                  
-                  </h1>
-                  <h1>
-                  spreading
-           </h1>
-       
+          <h1 className="font-bold text-wrap leading-tight !text-[110px] sm:!text-[110px] md:!text-[128px] md:w-[640px]">
+            We share <span className="text-[#e24943]">ideas</span> worth
+          </h1>
+          <h1 className="leading-tight !text-[80px] sm:!text-[80px] md:!text-[128px]">
+            spreading
+          </h1>
 
           {/* <motion.div
             initial="hidden"
@@ -32,7 +29,7 @@ export function HeroSection() {
                 transition: { duration: 0.8, delay: 0.6, ease: "easeOut" },
               },
             }}
-            className="bg-black/40 backdrop-blur-sm border  rounded-xl p-6 md:p-8 max-w-2xl mx-auto"
+            className="bg-black/40 backdrop-blur-sm border rounded-xl p-6 md:p-8 max-w-2xl mx-auto"
           >
             <p className="text-gray-300 mb-6 leading-relaxed">
               Imagine a day filled with brilliant speakers, thought-provoking conversations, and fresh connections. By
@@ -45,8 +42,14 @@ export function HeroSection() {
               </Button>
             </div>
           </motion.div> */}
-              </div>
-              <Link href={"https://heyzine.com/flip-book/53e1993e81.html"} className="relative top-10 text-[#e24943] font-bold">Know more! </Link>
+        </div>
+
+        <Link 
+          href="https://heyzine.com/flip-book/53e1993e81.html" 
+          className="relative block !mt-6 sm:!mt-10 text-[#e24943] font-bold mb-6"
+        >
+          Know more!
+        </Link>
       </div>
 
       {/* <div className="absolute bottom-10 left-0 right-0 flex justify-center animate-bounce">
