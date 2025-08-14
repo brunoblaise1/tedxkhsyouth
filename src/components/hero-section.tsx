@@ -8,7 +8,6 @@ export function HeroSection() {
       {/* <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,43,30,0.1),transparent_70%)]" />
       </div> */}
-
       <div className="mx-auto w-full">
         <div>  
           <h1 className="font-bold text-wrap leading-tight !text-[110px] sm:!text-[110px] md:!text-[128px] md:w-[640px]">
@@ -43,7 +42,6 @@ export function HeroSection() {
             </div>
           </motion.div> */}
         </div>
-
         <Link 
           href="https://heyzine.com/flip-book/53e1993e81.html" 
           className="relative block !mt-6 sm:!mt-10 text-[#e24943] font-bold mb-6"

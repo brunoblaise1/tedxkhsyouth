@@ -18,7 +18,6 @@
     --foreground: #ededed;
   }
 }
-
 body {
   color: var(--foreground);
   font-family: Neue Haas Grotesk Display Pro,sans-serif;
@@ -30,7 +29,6 @@ body {
   overflow-x: hidden;
 
 }
-
 h1{
 
   font-size: 8rem;
@@ -38,7 +36,6 @@ h1{
  
 
 }
-
 h2{
  
   font-size: 5rem;
