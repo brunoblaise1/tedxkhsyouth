@@ -69,9 +69,16 @@ export function Navbar() {
           </nav> */}
 
           <div className="flex items-center gap-4">
-            <button className="bg-[#e24943] hover:bg-[#e24943]/90 text-white  p-2 m-2">
+             <a
+              href="https://www.sinc.events/tedxkhs-yo-1315"
+              target="_blank"
+              rel="noopener noreferrer"
+              
+             >
+             <button className="bg-[#e24943] hover:bg-[#e24943]/90 text-white p-2 m-2 cursor-pointer">
               Get Ticket
-            </button>
+             </button>
+            </a>
           </div>
         </div>
       </div>
