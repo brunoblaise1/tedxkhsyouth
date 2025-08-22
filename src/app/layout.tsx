@@ -7,7 +7,6 @@ export const metadata: Metadata = {
   description:
     "TEDx Kigali High School Youth is a local gathering where live TED-like talks and performances are shared with the community.",
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
